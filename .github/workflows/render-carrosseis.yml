@@ -1,0 +1,61 @@
+name: Renderizar carrosséis
+
+on:
+  push:
+    branches: [main]
+    paths: ['carrosseis/**/roteiro.json', 'tools/render.py']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-carrosseis
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fontes Inter
+        run: sudo apt-get update && sudo apt-get install -y fonts-inter
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Playwright
+        run: pip install playwright && python -m playwright install --with-deps chromium
+
+      - name: Renderizar carrosséis novos ou alterados
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -e
+          : > /tmp/alvos
+          if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
+            git diff --name-only "$BEFORE" "$GITHUB_SHA" -- 'carrosseis/*/roteiro.json' >> /tmp/alvos || true
+          fi
+          for f in carrosseis/*/roteiro.json; do
+            [ -f "$(dirname "$f")/slide-01.jpg" ] || echo "$f" >> /tmp/alvos
+          done
+          sort -u /tmp/alvos | while read -r f; do
+            [ -f "$f" ] && python tools/render.py "$f"
+          done
+
+      - name: Commit dos slides
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add carrosseis
+          if git diff --cached --quiet; then
+            echo "Nada novo para commitar."
+          else
+            git commit -m "Renderiza slides dos carrosséis"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
