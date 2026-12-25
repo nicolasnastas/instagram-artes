@@ -1,0 +1,30 @@
+{
+  "titulo": "Mito ou verdade: dá para renunciar à herança em favor de um irmão?",
+  "data": "2026-12-29T12:00:00-03:00",
+  "perfil": "nicolasnastas.adv",
+  "slides": [
+    {"tipo": "hook", "fundo": "dark", "etiqueta": "Mito ou verdade",
+     "titulo": "Dá para renunciar à herança em favor de um irmão?", "destaque": ["em favor de um irmão?"],
+     "texto": "A resposta depende de um detalhe importante."},
+    {"fundo": "light",
+     "titulo": "Às vezes, um herdeiro não quer receber a sua parte.",
+     "texto": "Ele prefere que ela fique com um irmão ou com outro familiar. Mas a forma de fazer isso muda tudo."},
+    {"fundo": "light", "etiqueta": "Renúncia",
+     "titulo": "Na renúncia, você não escolhe quem fica com a sua parte.", "destaque": ["não escolhe"],
+     "texto": "Ela vai para os outros herdeiros, na ordem da lei. É feita por escritura pública ou nos autos, e não dá para voltar atrás.\n(Código Civil, arts. 1.806, 1.810 e 1.812)"},
+    {"fundo": "light", "etiqueta": "Cessão",
+     "titulo": "Para beneficiar alguém específico, o caminho é outro.", "destaque": ["alguém específico"],
+     "texto": "É a cessão de direitos hereditários: o herdeiro aceita a herança e transfere a sua parte, por escritura pública.\n(Código Civil, art. 1.793)"},
+    {"tipo": "quote", "fundo": "dark",
+     "titulo": "“Então tanto faz o nome que eu der?”",
+     "texto": "Não. Em São Paulo, a renúncia pura e simples não paga ITCMD. Já a renúncia em favor de alguém é tratada como doação e pode pagar o imposto.\n(Lei estadual 10.705/2000, art. 5º)"},
+    {"fundo": "light",
+     "titulo": "Antes de assinar, vale entender as consequências.",
+     "texto": "Um advogado avalia se a renúncia ou a cessão faz sentido para a família, inclusive quanto a impostos e credores."},
+    {"fundo": "dark", "etiqueta": "Salve",
+     "titulo": "Salve e compartilhe com quem pensa em abrir mão da herança.", "destaque": ["compartilhe"],
+     "texto": "Ficou com alguma dúvida? Me chama no direct.",
+     "assinatura": "Nicolas Nastas · Advogado · OAB/SP 541.958"}
+  ],
+  "legenda": "Mito ou verdade: dá para renunciar à herança em favor de um irmão?\n\nMito, pelo menos do jeito que muita gente imagina. Na renúncia, o herdeiro abre mão da herança sem escolher quem vai ficar com a parte dele. Na sucessão sem testamento, essa parte vai para os outros herdeiros da mesma classe ou, se ele for o único, para a classe seguinte (Código Civil, art. 1.810).\n\nA renúncia precisa ser feita por escritura pública ou nos autos do inventário (art. 1.806), não pode ser parcial nem ter condição (art. 1.808) e não pode ser desfeita depois (art. 1.812).\n\nQuando a ideia é beneficiar uma pessoa específica, o caminho é a cessão de direitos hereditários, feita por escritura pública (art. 1.793). Nesse caso, o herdeiro aceita a herança e transfere a sua parte.\n\nA diferença também aparece no imposto. Em São Paulo, a renúncia pura e simples não paga ITCMD (Lei estadual 10.705/2000, art. 5º). Já a chamada renúncia em favor de alguém é tratada como doação e pode pagar o imposto.\n\nSalve este post e compartilhe com quem pensa em abrir mão da herança.\n\n#heranca #renunciadeheranca #inventario #cessaodedireitoshereditarios #itcmd #inventarioextrajudicial #partilhadebens #direitodassucessoes #direitodefamilia #advogado #advocacia #saojosedoscampos #sjc #valedoparaiba"
+}

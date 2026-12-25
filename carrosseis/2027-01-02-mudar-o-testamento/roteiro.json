@@ -1,0 +1,30 @@
+{
+  "titulo": "Mito ou verdade: depois de feito, o testamento não pode mais ser mudado?",
+  "data": "2027-01-02T12:00:00-03:00",
+  "perfil": "nicolasnastas.adv",
+  "slides": [
+    {"tipo": "hook", "fundo": "dark", "etiqueta": "Mito ou verdade",
+     "titulo": "Fiz um testamento. Agora não dá mais para mudar?", "destaque": ["não dá mais para mudar?"],
+     "texto": "Começo de ano é um bom momento para tirar essa dúvida."},
+    {"fundo": "light",
+     "titulo": "A vida muda, e o testamento feito anos atrás continua igual.",
+     "texto": "Nasce um neto, um casamento termina, um bem é vendido. Muita gente acha que ficou presa ao que assinou."},
+    {"fundo": "light", "etiqueta": "Mito",
+     "titulo": "O testamento pode ser mudado a qualquer tempo.", "destaque": ["a qualquer tempo"],
+     "texto": "Só quem fez o testamento pode alterá-lo, e não precisa explicar o motivo.\n(Código Civil, art. 1.858)"},
+    {"fundo": "light", "etiqueta": "Como",
+     "titulo": "A mudança é feita por um novo testamento.", "destaque": ["novo testamento"],
+     "texto": "Ele pode revogar o anterior por inteiro ou só em parte.\n(Código Civil, arts. 1.969 e 1.970)"},
+    {"tipo": "quote", "fundo": "dark",
+     "titulo": "“Mas eu fiz no cartório. Não tem volta?”",
+     "texto": "Tem. Mesmo o testamento público pode ser revogado por um novo testamento, desde que a pessoa tenha pleno discernimento ao fazê-lo.\n(Código Civil, arts. 1.860 e 1.969)"},
+    {"fundo": "light",
+     "titulo": "Revisar o testamento também é planejar.",
+     "texto": "Um advogado confere se o texto ainda reflete a sua vontade e respeita a parte reservada aos herdeiros necessários."},
+    {"fundo": "dark", "etiqueta": "Salve",
+     "titulo": "Salve e compartilhe com quem já fez um testamento.", "destaque": ["compartilhe"],
+     "texto": "Ficou com alguma dúvida? Me chama no direct.",
+     "assinatura": "Nicolas Nastas · Advogado · OAB/SP 541.958"}
+  ],
+  "legenda": "Mito ou verdade: depois de feito, o testamento não pode mais ser mudado?\n\nMito. Pelo Código Civil, o testamento é um ato personalíssimo e pode ser mudado a qualquer tempo (art. 1.858). Só quem fez o testamento pode alterá-lo. A mudança é feita por meio de um novo testamento, que pode revogar o anterior por inteiro ou apenas em parte (arts. 1.969 e 1.970).\n\nIsso vale também para o testamento público, feito em cartório. O que a lei exige é que, no momento de testar, a pessoa tenha pleno discernimento (art. 1.860).\n\nAo revisar, a regra da legítima continua valendo: havendo herdeiros necessários, metade da herança é reservada a eles (arts. 1.789 e 1.846). E a reforma do Código Civil ainda está em análise no Senado e não é lei. Hoje vale a regra atual.\n\nO começo do ano costuma ser um momento de rever planos. Se a sua vida mudou desde que você fez o testamento, pode valer a pena olhar para ele com calma.\n\nSalve este post e compartilhe com quem já fez um testamento.\n\n#testamento #planejamentosucessorio #heranca #revogacaodetestamento #herdeirosnecessarios #legitima #direitodassucessoes #direitodefamilia #advogado #advocacia #saojosedoscampos #sjc #valedoparaiba"
+}
